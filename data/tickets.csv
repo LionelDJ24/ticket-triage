@@ -1,0 +1,21 @@
+id,subject,description,expected_category,expected_priority
+1,Wi-Fi coupé à tout l'étage,"Depuis 9h, plus aucun poste du 2e étage ne se connecte au Wi-Fi. Une vingtaine de personnes ne peuvent plus travailler.",network,critical
+2,Souris sans fil,Pourrais-je avoir une souris sans fil pour mon poste ? La mienne fonctionne mais je préfère sans fil.,hardware,low
+3,Mot de passe oublié,"Je n'arrive plus à me connecter à mon compte Windows, j'ai oublié mon mot de passe.",account_access,medium
+4,Identifiants saisis sur un site suspect,J'ai reçu un mail qui prétendait venir de l'IT et j'ai saisi mon identifiant et mon mot de passe d'entreprise sur la page du lien. Je pense que c'était du phishing.,security,critical
+5,Excel plante à l'ouverture,Excel se ferme tout seul quand j'ouvre le fichier de budget. Les autres fichiers fonctionnent.,software,medium
+6,Boîte mail pleine,"Mon quota est dépassé, je ne reçois plus de nouveaux messages. Pouvez-vous l'augmenter ?",email,medium
+7,VPN impossible depuis la maison,Le VPN affiche une erreur de connexion depuis ce matin. Je suis en télétravail et j'ai une réunion client à 14h.,network,high
+8,Écran qui clignote,"L'écran de mon poste clignote par moments, ça fatigue les yeux mais je peux travailler.",hardware,low
+9,Compte bloqué après 3 essais,Mon compte est verrouillé après des erreurs de mot de passe. Je dois envoyer la paie avant midi.,account_access,high
+10,Installation de Visio,"Je voudrais installer Visio pour faire des schémas, rien d'urgent.",software,low
+11,Mails qui n'arrivent pas aux clients,"Depuis hier, les mails envoyés par tout le service commercial reviennent en erreur. Les clients ne reçoivent plus nos devis.",email,critical
+12,Imprimante du couloir en panne,L'imprimante n'imprime plus et affiche un bourrage alors que le papier n'est pas coincé. Il y en a une autre au 1er étage.,hardware,low
+13,Ordinateur infecté ?,Mon PC affiche des fenêtres publicitaires partout et un message qui dit que mes fichiers sont chiffrés.,security,critical
+14,Accès au dossier partagé Compta,Je viens de rejoindre l'équipe comptabilité et je n'ai pas accès au dossier partagé Compta.,account_access,medium
+15,Site intranet très lent,"Depuis une semaine l'intranet met plus d'une minute à s'ouvrir, pour moi et mes collègues.",network,medium
+16,Mise à jour Teams,Teams me propose une mise à jour mais je n'ai pas les droits pour l'installer.,software,low
+17,Pièce jointe bloquée,Un client m'envoie un devis en PDF mais mon antivirus bloque la pièce jointe. Le mail vient bien du client.,security,medium
+18,Logiciel de facturation inaccessible,"Le logiciel de facturation affiche une erreur 500 pour toute la comptabilité, et la clôture mensuelle est demain.",software,high
+19,Clavier qui ne fonctionne plus,"Mon clavier ne répond plus du tout, je ne peux plus rien taper. J'ai une présentation à rendre dans deux heures.",hardware,high
+20,Calendrier non synchronisé,Mon calendrier Outlook ne se synchronise plus avec mon téléphone depuis deux jours.,email,low
